@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T19:31:19+08:00",
+  "updatedAt": "2026-11-29T20:00:45+08:00",
   "source": {
-    "market": "Eastmoney push2.eastmoney.com",
+    "market": "Sina Finance hq.sinajs.cn",
     "weather": "Open-Meteo"
   },
   "index": {
@@ -14,10 +14,10 @@
     "high": 3610.72,
     "low": 3467.41,
     "volume": 634626966,
-    "amount": 929777242144.2,
+    "amount": 929777242144.0,
     "trend": "指数偏强",
     "risk": "相对强",
-    "quoteTime": "2026-11-29T19:30:57+08:00",
+    "quoteTime": "2026-11-27T15:35:57+08:00",
     "volumeTone": "成交额约9298亿",
     "series": [
       3589.53,
@@ -80,11 +80,11 @@
       "open": 7.25,
       "high": 7.37,
       "low": 7.18,
-      "volume": 242856,
+      "volume": 24285563,
       "amount": 176582653.3,
       "trend": "盘中偏强",
       "risk": "弱于指数",
-      "quoteTime": "2026-11-29T19:31:00+08:00"
+      "quoteTime": "2026-11-27T15:35:30+08:00"
     },
     {
       "name": "华润三九",
@@ -95,11 +95,11 @@
       "open": 25.71,
       "high": 26.08,
       "low": 25.43,
-      "volume": 120418,
+      "volume": 12041791,
       "amount": 310103877.97,
       "trend": "盘中偏强",
       "risk": "弱于指数",
-      "quoteTime": "2026-11-29T19:31:06+08:00"
+      "quoteTime": "2026-11-27T15:35:30+08:00"
     },
     {
       "name": "光启技术",
@@ -110,11 +110,11 @@
       "open": 17.19,
       "high": 18.38,
       "low": 16.9,
-      "volume": 629684,
+      "volume": 62968354,
       "amount": 1113591878.81,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2026-11-29T19:31:09+08:00"
+      "quoteTime": "2026-11-27T15:35:45+08:00"
     },
     {
       "name": "迅游科技",
@@ -125,11 +125,11 @@
       "open": 27.99,
       "high": 29.3,
       "low": 26.91,
-      "volume": 70415,
+      "volume": 7041452,
       "amount": 198845690.66,
       "trend": "盘中偏强",
       "risk": "弱于指数",
-      "quoteTime": "2026-11-29T19:31:14+08:00"
+      "quoteTime": "2026-11-27T15:35:45+08:00"
     },
     {
       "name": "伊利股份",
@@ -140,18 +140,18 @@
       "open": 33.26,
       "high": 33.4,
       "low": 31.97,
-      "volume": 1204083,
+      "volume": 120408338,
       "amount": 3928240680.0,
       "trend": "盘中偏弱",
       "risk": "弱于指数",
-      "quoteTime": "2026-11-29T19:31:16+08:00"
+      "quoteTime": "2026-11-27T15:34:59+08:00"
     }
   ],
   "weather": {
     "city": "深圳",
     "condition": "晴",
     "temperature": 19,
-    "humidity": 72,
+    "humidity": 73,
     "wind": "东风 14km/h"
   },
   "ui": {
