@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:00:55+08:00",
+  "updatedAt": "2026-11-30T15:30:41+08:00",
   "source": {
     "market": "Sina Finance hq.sinajs.cn",
     "weather": "Open-Meteo"
@@ -17,7 +17,7 @@
     "amount": 1094820262234.0,
     "trend": "指数偏强",
     "risk": "相对强",
-    "quoteTime": "2026-11-30T15:00:27+08:00",
+    "quoteTime": "2026-11-30T15:30:33+08:00",
     "volumeTone": "成交额约10948亿",
     "series": []
   },
@@ -35,7 +35,7 @@
       "amount": 156492833.23,
       "trend": "盘中偏强",
       "risk": "弱于指数",
-      "quoteTime": "2026-11-30T15:00:00+08:00"
+      "quoteTime": "2026-11-30T15:30:00+08:00"
     },
     {
       "name": "华润三九",
@@ -50,7 +50,7 @@
       "amount": 337311532.44,
       "trend": "盘中偏弱",
       "risk": "弱于指数",
-      "quoteTime": "2026-11-30T15:00:00+08:00"
+      "quoteTime": "2026-11-30T15:30:00+08:00"
     },
     {
       "name": "光启技术",
@@ -65,7 +65,7 @@
       "amount": 1346923780.86,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2026-11-30T15:00:00+08:00"
+      "quoteTime": "2026-11-30T15:30:00+08:00"
     },
     {
       "name": "迅游科技",
@@ -80,7 +80,7 @@
       "amount": 231972566.58,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2026-11-30T15:00:00+08:00"
+      "quoteTime": "2026-11-30T15:30:00+08:00"
     },
     {
       "name": "伊利股份",
@@ -95,16 +95,15 @@
       "amount": 2843134424.0,
       "trend": "绿盘震荡",
       "risk": "弱于指数",
-      "quoteTime": "2026-11-30T15:00:01+08:00"
+      "quoteTime": "2026-11-30T15:30:38+08:00"
     }
   ],
   "weather": {
     "city": "深圳",
-    "condition": "天气",
-    "temperature": 0,
-    "humidity": 0,
-    "wind": "待更新",
-    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+    "condition": "多云",
+    "temperature": 26,
+    "humidity": 49,
+    "wind": "东风 9km/h"
   },
   "ui": {
     "eyebrow": "A股观察"
