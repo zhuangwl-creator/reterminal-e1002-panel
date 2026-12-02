@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:00:57+08:00",
+  "updatedAt": "2026-12-02T08:30:38+08:00",
   "source": {
     "market": "Sina Finance 美股 hq.sinajs.cn",
     "weather": "Open-Meteo"
@@ -17,7 +17,7 @@
     "amount": 7933455036.0,
     "trend": "指数偏强",
     "risk": "相对强",
-    "quoteTime": "2026-12-02T08:00:44+08:00",
+    "quoteTime": "2026-12-02T08:30:37+08:00",
     "volumeTone": "成交额约79亿",
     "series": [
       24799.55,
@@ -80,11 +80,11 @@
       "open": 139.19,
       "high": 140.41,
       "low": 137.2,
-      "volume": 85818917,
+      "volume": 85914217,
       "amount": 101418837.0,
       "trend": "盘中偏弱",
       "risk": "弱于指数",
-      "quoteTime": "2026-12-02T08:00:44+08:00"
+      "quoteTime": "2026-12-02T08:30:37+08:00"
     },
     {
       "name": "苹果",
@@ -95,11 +95,11 @@
       "open": 350.99,
       "high": 351.72,
       "low": 348.45,
-      "volume": 38443273,
+      "volume": 38462230,
       "amount": 48128982.0,
       "trend": "绿盘震荡",
       "risk": "弱于指数",
-      "quoteTime": "2026-12-02T08:00:44+08:00"
+      "quoteTime": "2026-12-02T08:30:37+08:00"
     },
     {
       "name": "谷歌",
@@ -110,11 +110,11 @@
       "open": 291.77,
       "high": 298.15,
       "low": 291.25,
-      "volume": 30459088,
+      "volume": 30477317,
       "amount": 27326849.0,
       "trend": "盘中偏强",
       "risk": "跟随指数",
-      "quoteTime": "2026-12-02T08:00:44+08:00"
+      "quoteTime": "2026-12-02T08:30:37+08:00"
     },
     {
       "name": "特斯拉",
@@ -125,11 +125,11 @@
       "open": 417.75,
       "high": 425.66,
       "low": 413.13,
-      "volume": 34997796,
+      "volume": 35016691,
       "amount": 33454379.0,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2026-12-02T08:00:44+08:00"
+      "quoteTime": "2026-12-02T08:30:37+08:00"
     },
     {
       "name": "微软",
@@ -140,11 +140,11 @@
       "open": 484.3,
       "high": 484.8,
       "low": 471.96,
-      "volume": 34210635,
+      "volume": 34221422,
       "amount": 28811059.0,
       "trend": "盘中偏弱",
       "risk": "弱于指数",
-      "quoteTime": "2026-12-02T08:00:44+08:00"
+      "quoteTime": "2026-12-02T08:30:37+08:00"
     },
     {
       "name": "博通",
@@ -155,11 +155,11 @@
       "open": 332.51,
       "high": 346.06,
       "low": 330.0,
-      "volume": 26360136,
+      "volume": 26369942,
       "amount": 32491837.0,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2026-12-02T08:00:44+08:00"
+      "quoteTime": "2026-12-02T08:30:37+08:00"
     },
     {
       "name": "可口可乐",
@@ -170,20 +170,19 @@
       "open": 95.19,
       "high": 95.64,
       "low": 93.82,
-      "volume": 22840549,
+      "volume": 22848073,
       "amount": 21519196.0,
       "trend": "盘中偏弱",
       "risk": "弱于指数",
-      "quoteTime": "2026-12-02T08:00:44+08:00"
+      "quoteTime": "2026-12-02T08:30:37+08:00"
     }
   ],
   "weather": {
     "city": "深圳",
-    "condition": "天气",
-    "temperature": 0,
-    "humidity": 0,
-    "wind": "待更新",
-    "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+    "condition": "少云",
+    "temperature": 22,
+    "humidity": 68,
+    "wind": "东风 9km/h"
   },
   "ui": {
     "eyebrow": "美股观察"
