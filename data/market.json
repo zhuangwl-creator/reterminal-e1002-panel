@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:30:38+08:00",
+  "updatedAt": "2026-12-10T12:00:40+08:00",
   "source": {
     "market": "Sina Finance hq.sinajs.cn",
     "weather": "Open-Meteo"
@@ -17,7 +17,7 @@
     "amount": 519951153429.0,
     "trend": "指数偏强",
     "risk": "相对强",
-    "quoteTime": "2026-12-10T11:30:27+08:00",
+    "quoteTime": "2026-12-10T11:35:57+08:00",
     "volumeTone": "成交额约5200亿",
     "series": []
   },
@@ -101,9 +101,9 @@
   "weather": {
     "city": "深圳",
     "condition": "阴",
-    "temperature": 20,
+    "temperature": 21,
     "humidity": 64,
-    "wind": "东北风 11km/h"
+    "wind": "北风 10km/h"
   },
   "ui": {
     "eyebrow": "A股观察"
