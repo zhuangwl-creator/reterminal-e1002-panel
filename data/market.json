@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:01:06+08:00",
+  "updatedAt": "2026-12-19T05:30:41+08:00",
   "source": {
     "market": "Sina Finance 美股 hq.sinajs.cn",
     "weather": "Open-Meteo"
@@ -7,17 +7,17 @@
   "index": {
     "name": "纳斯达克指数",
     "code": "IXIC",
-    "price": 24892.04,
-    "change": 471.86,
-    "changePct": 1.93,
+    "price": 24888.18,
+    "change": 468.0,
+    "changePct": 1.92,
     "open": 24399.77,
-    "high": 24892.04,
+    "high": 24897.03,
     "low": 24312.74,
-    "volume": 7124043410,
+    "volume": 12446526122,
     "amount": 7818922382.0,
     "trend": "指数偏强",
     "risk": "相对强",
-    "quoteTime": "2026-12-19T05:01:05+08:00",
+    "quoteTime": "2026-12-19T05:30:40+08:00",
     "volumeTone": "成交额约78亿",
     "series": [
       24822.23,
@@ -74,77 +74,77 @@
     {
       "name": "SPCX",
       "code": "SPCX",
-      "price": 153.94,
-      "change": 1.53,
-      "changePct": 1.0,
+      "price": 154.0,
+      "change": 1.59,
+      "changePct": 1.04,
       "open": 151.58,
-      "high": 155.2,
+      "high": 156.97,
       "low": 148.48,
-      "volume": 135055947,
+      "volume": 380431513,
       "amount": 107867958.0,
       "trend": "盘中偏强",
       "risk": "跟随指数",
-      "quoteTime": "2026-12-19T05:01:05+08:00"
+      "quoteTime": "2026-12-19T05:30:40+08:00"
     },
     {
       "name": "苹果",
       "code": "AAPL",
-      "price": 337.64,
-      "change": 8.91,
-      "changePct": 2.71,
+      "price": 337.76,
+      "change": 9.03,
+      "changePct": 2.75,
       "open": 331.72,
-      "high": 338.62,
+      "high": 338.8,
       "low": 326.33,
-      "volume": 62661617,
+      "volume": 144480318,
       "amount": 39138972.0,
       "trend": "盘中偏强",
       "risk": "跟随指数",
-      "quoteTime": "2026-12-19T05:01:05+08:00"
+      "quoteTime": "2026-12-19T05:30:40+08:00"
     },
     {
       "name": "谷歌",
       "code": "GOOG",
-      "price": 278.74,
-      "change": 3.45,
-      "changePct": 1.25,
+      "price": 278.61,
+      "change": 3.32,
+      "changePct": 1.21,
       "open": 274.76,
       "high": 279.26,
       "low": 271.6,
-      "volume": 18994356,
+      "volume": 48293510,
       "amount": 20545089.0,
       "trend": "盘中偏强",
       "risk": "跟随指数",
-      "quoteTime": "2026-12-19T05:01:05+08:00"
+      "quoteTime": "2026-12-19T05:30:40+08:00"
     },
     {
       "name": "特斯拉",
       "code": "TSLA",
-      "price": 393.3,
-      "change": 17.27,
-      "changePct": 4.59,
+      "price": 393.33,
+      "change": 17.3,
+      "changePct": 4.6,
       "open": 375.5,
       "high": 393.82,
       "low": 374.59,
-      "volume": 36474234,
+      "volume": 56644479,
       "amount": 37692016.0,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2026-12-19T05:01:05+08:00"
+      "quoteTime": "2026-12-19T05:30:40+08:00"
     },
     {
       "name": "微软",
       "code": "MSFT",
-      "price": 452.36,
-      "change": 13.16,
-      "changePct": 3.0,
+      "price": 452.15,
+      "change": 12.95,
+      "changePct": 2.95,
       "open": 445.22,
       "high": 453.76,
       "low": 441.78,
-      "volume": 26096863,
+      "volume": 61846769,
       "amount": 26709096.0,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2026-12-19T05:01:05+08:00"
+      "quoteTime": "2026-12-19T05:30:40+08:00"
     },
     {
       "name": "博通",
@@ -155,11 +155,11 @@
       "open": 385.59,
       "high": 395.0,
       "low": 381.96,
-      "volume": 30277451,
+      "volume": 98498516,
       "amount": 35311187.0,
       "trend": "盘中偏强",
       "risk": "弱于指数",
-      "quoteTime": "2026-12-19T05:01:05+08:00"
+      "quoteTime": "2026-12-19T05:30:40+08:00"
     },
     {
       "name": "可口可乐",
@@ -170,18 +170,18 @@
       "open": 92.95,
       "high": 94.19,
       "low": 92.6,
-      "volume": 14322376,
+      "volume": 40378952,
       "amount": 17732224.0,
       "trend": "盘中偏强",
       "risk": "弱于指数",
-      "quoteTime": "2026-12-19T05:01:05+08:00"
+      "quoteTime": "2026-12-19T05:30:40+08:00"
     }
   ],
   "weather": {
     "city": "深圳",
     "condition": "小雨",
     "temperature": 13,
-    "humidity": 93,
+    "humidity": 95,
     "wind": "东北风 14km/h"
   },
   "ui": {
