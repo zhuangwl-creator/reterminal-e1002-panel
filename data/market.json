@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:00:45+08:00",
+  "updatedAt": "2026-12-19T15:30:42+08:00",
   "source": {
     "market": "Sina Finance hq.sinajs.cn",
     "weather": "Open-Meteo"
@@ -150,9 +150,9 @@
   "weather": {
     "city": "深圳",
     "condition": "小雨",
-    "temperature": 14,
-    "humidity": 82,
-    "wind": "北风 15km/h"
+    "temperature": 13,
+    "humidity": 86,
+    "wind": "东北风 12km/h"
   },
   "ui": {
     "eyebrow": "A股观察"
