@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:00:52+08:00",
+  "updatedAt": "2026-12-21T20:30:52+08:00",
   "source": {
     "market": "Sina Finance hq.sinajs.cn",
     "weather": "Open-Meteo"
@@ -151,7 +151,7 @@
     "city": "深圳",
     "condition": "少云",
     "temperature": 11,
-    "humidity": 73,
+    "humidity": 74,
     "wind": "东北风 8km/h"
   },
   "ui": {
