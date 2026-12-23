@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:58:38+08:00",
+  "updatedAt": "2026-12-23T23:00:54+08:00",
   "source": {
     "market": "Sina Finance 美股 hq.sinajs.cn",
     "weather": "Open-Meteo"
@@ -7,17 +7,17 @@
   "index": {
     "name": "纳斯达克指数",
     "code": "IXIC",
-    "price": 24859.44,
-    "change": 113.46,
-    "changePct": 0.46,
+    "price": 24867.48,
+    "change": 121.5,
+    "changePct": 0.49,
     "open": 24721.83,
     "high": 24885.8,
     "low": 24659.3,
-    "volume": 1413413867,
+    "volume": 1449593869,
     "amount": 7699559093.0,
     "trend": "窄幅震荡",
     "risk": "观察",
-    "quoteTime": "2026-12-23T22:58:37+08:00",
+    "quoteTime": "2026-12-23T23:00:53+08:00",
     "volumeTone": "成交额约77亿",
     "series": [
       24721.83,
@@ -49,122 +49,124 @@
       24845.72,
       24847.11,
       24860.86,
-      24864.38
+      24864.38,
+      24857.19,
+      24870.7
     ]
   },
   "stocks": [
     {
       "name": "SPCX",
       "code": "SPCX",
-      "price": 157.6,
-      "change": 7.25,
-      "changePct": 4.82,
+      "price": 157.39,
+      "change": 7.04,
+      "changePct": 4.68,
       "open": 153.94,
       "high": 158.56,
       "low": 152.01,
-      "volume": 25778216,
+      "volume": 27027359,
       "amount": 144853564.0,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2026-12-23T22:58:37+08:00"
+      "quoteTime": "2026-12-23T23:00:53+08:00"
     },
     {
       "name": "苹果",
       "code": "AAPL",
-      "price": 342.38,
-      "change": 0.84,
-      "changePct": 0.25,
+      "price": 342.33,
+      "change": 0.79,
+      "changePct": 0.23,
       "open": 342.47,
       "high": 342.96,
       "low": 340.38,
-      "volume": 2257873,
+      "volume": 2389429,
       "amount": 54135771.0,
       "trend": "红盘震荡",
       "risk": "跟随指数",
-      "quoteTime": "2026-12-23T22:58:37+08:00"
+      "quoteTime": "2026-12-23T23:00:53+08:00"
     },
     {
       "name": "谷歌",
       "code": "GOOG",
-      "price": 285.99,
-      "change": -0.03,
-      "changePct": -0.01,
+      "price": 285.94,
+      "change": -0.08,
+      "changePct": -0.03,
       "open": 285.85,
       "high": 286.5,
       "low": 283.44,
-      "volume": 1482770,
+      "volume": 1542588,
       "amount": 25681465.0,
       "trend": "绿盘震荡",
       "risk": "跟随指数",
-      "quoteTime": "2026-12-23T22:58:37+08:00"
+      "quoteTime": "2026-12-23T23:00:53+08:00"
     },
     {
       "name": "特斯拉",
       "code": "TSLA",
-      "price": 386.96,
-      "change": -5.2,
-      "changePct": -1.33,
+      "price": 386.63,
+      "change": -5.53,
+      "changePct": -1.41,
       "open": 391.63,
       "high": 391.9,
-      "low": 386.18,
-      "volume": 3550734,
+      "low": 386.02,
+      "volume": 3867778,
       "amount": 35805373.0,
       "trend": "盘中偏弱",
       "risk": "弱于指数",
-      "quoteTime": "2026-12-23T22:58:37+08:00"
+      "quoteTime": "2026-12-23T23:00:53+08:00"
     },
     {
       "name": "微软",
       "code": "MSFT",
-      "price": 459.25,
-      "change": 0.34,
-      "changePct": 0.07,
+      "price": 458.88,
+      "change": -0.03,
+      "changePct": -0.01,
       "open": 458.58,
       "high": 460.32,
       "low": 454.92,
-      "volume": 1314055,
+      "volume": 1369186,
       "amount": 32345929.0,
-      "trend": "盘中偏强",
+      "trend": "绿盘震荡",
       "risk": "跟随指数",
-      "quoteTime": "2026-12-23T22:58:37+08:00"
+      "quoteTime": "2026-12-23T23:00:53+08:00"
     },
     {
       "name": "博通",
       "code": "AVGO",
-      "price": 396.03,
-      "change": 7.09,
-      "changePct": 1.82,
+      "price": 396.04,
+      "change": 7.1,
+      "changePct": 1.83,
       "open": 385.31,
-      "high": 396.65,
+      "high": 396.8,
       "low": 384.0,
-      "volume": 3590870,
+      "volume": 3721959,
       "amount": 45776044.0,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2026-12-23T22:58:37+08:00"
+      "quoteTime": "2026-12-23T23:00:53+08:00"
     },
     {
       "name": "可口可乐",
       "code": "KO",
-      "price": 93.63,
-      "change": 0.35,
-      "changePct": 0.38,
+      "price": 93.6,
+      "change": 0.32,
+      "changePct": 0.34,
       "open": 93.55,
       "high": 93.9,
       "low": 93.4,
-      "volume": 1010937,
+      "volume": 1049249,
       "amount": 19662752.0,
       "trend": "盘中偏强",
       "risk": "跟随指数",
-      "quoteTime": "2026-12-23T22:58:37+08:00"
+      "quoteTime": "2026-12-23T23:00:53+08:00"
     }
   ],
   "weather": {
     "city": "深圳",
     "condition": "少云",
     "temperature": 19,
-    "humidity": 89,
-    "wind": "东北风 2km/h"
+    "humidity": 90,
+    "wind": "东北风 1km/h"
   },
   "ui": {
     "eyebrow": "美股观察"
