@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:00:46+08:00",
+  "updatedAt": "2027-01-01T05:30:41+08:00",
   "source": {
     "market": "Sina Finance 美股 hq.sinajs.cn",
     "weather": "Open-Meteo"
@@ -7,17 +7,17 @@
   "index": {
     "name": "纳斯达克指数",
     "code": "IXIC",
-    "price": 24497.56,
-    "change": -232.25,
-    "changePct": -0.94,
+    "price": 24493.17,
+    "change": -236.65,
+    "changePct": -0.96,
     "open": 24691.88,
     "high": 24704.32,
     "low": 24283.2,
-    "volume": 4840170582,
+    "volume": 5781330052,
     "amount": 7085191576.0,
     "trend": "指数偏弱",
     "risk": "观察",
-    "quoteTime": "2027-01-01T05:00:45+08:00",
+    "quoteTime": "2027-01-01T05:30:40+08:00",
     "volumeTone": "成交额约71亿",
     "series": [
       24461.65,
@@ -80,109 +80,109 @@
       "open": 151.74,
       "high": 153.04,
       "low": 148.59,
-      "volume": 54565625,
+      "volume": 55182357,
       "amount": 121397314.0,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2027-01-01T05:00:45+08:00"
+      "quoteTime": "2027-01-01T05:30:40+08:00"
     },
     {
       "name": "苹果",
       "code": "AAPL",
-      "price": 337.13,
-      "change": -2.85,
-      "changePct": -0.84,
+      "price": 337.33,
+      "change": -2.65,
+      "changePct": -0.78,
       "open": 339.94,
       "high": 340.23,
       "low": 335.1,
-      "volume": 16455165,
+      "volume": 26213464,
       "amount": 45663363.0,
       "trend": "盘中偏弱",
       "risk": "跟随指数",
-      "quoteTime": "2027-01-01T05:00:45+08:00"
+      "quoteTime": "2027-01-01T05:30:40+08:00"
     },
     {
       "name": "谷歌",
       "code": "GOOG",
-      "price": 277.76,
-      "change": -0.63,
-      "changePct": -0.23,
+      "price": 277.68,
+      "change": -0.71,
+      "changePct": -0.26,
       "open": 277.0,
       "high": 278.3,
       "low": 274.64,
-      "volume": 9787716,
+      "volume": 14425205,
       "amount": 20441902.0,
       "trend": "绿盘震荡",
       "risk": "跟随指数",
-      "quoteTime": "2027-01-01T05:00:45+08:00"
+      "quoteTime": "2027-01-01T05:30:40+08:00"
     },
     {
       "name": "特斯拉",
       "code": "TSLA",
-      "price": 389.64,
-      "change": 2.1,
-      "changePct": 0.54,
+      "price": 389.99,
+      "change": 2.45,
+      "changePct": 0.63,
       "open": 387.48,
       "high": 393.19,
       "low": 383.6,
-      "volume": 21423523,
+      "volume": 24006435,
       "amount": 26031721.0,
       "trend": "盘中偏强",
       "risk": "强于指数",
-      "quoteTime": "2027-01-01T05:00:45+08:00"
+      "quoteTime": "2027-01-01T05:30:40+08:00"
     },
     {
       "name": "微软",
       "code": "MSFT",
-      "price": 457.12,
-      "change": -5.05,
-      "changePct": -1.09,
+      "price": 457.31,
+      "change": -4.86,
+      "changePct": -1.05,
       "open": 461.39,
       "high": 462.6,
       "low": 452.97,
-      "volume": 9122084,
+      "volume": 14269803,
       "amount": 24995268.0,
       "trend": "盘中偏弱",
       "risk": "跟随指数",
-      "quoteTime": "2027-01-01T05:00:45+08:00"
+      "quoteTime": "2027-01-01T05:30:40+08:00"
     },
     {
       "name": "博通",
       "code": "AVGO",
-      "price": 386.61,
-      "change": -7.08,
-      "changePct": -1.8,
+      "price": 386.85,
+      "change": -6.84,
+      "changePct": -1.74,
       "open": 390.65,
       "high": 391.85,
       "low": 385.25,
-      "volume": 9910530,
+      "volume": 14119953,
       "amount": 32559803.0,
       "trend": "盘中偏弱",
       "risk": "跟随指数",
-      "quoteTime": "2027-01-01T05:00:45+08:00"
+      "quoteTime": "2027-01-01T05:30:40+08:00"
     },
     {
       "name": "可口可乐",
       "code": "KO",
-      "price": 93.26,
-      "change": -0.85,
-      "changePct": -0.9,
+      "price": 93.24,
+      "change": -0.87,
+      "changePct": -0.92,
       "open": 94.05,
       "high": 94.1,
       "low": 93.11,
-      "volume": 5958070,
+      "volume": 10884764,
       "amount": 16445689.0,
       "trend": "盘中偏弱",
       "risk": "跟随指数",
-      "quoteTime": "2027-01-01T05:00:45+08:00"
+      "quoteTime": "2027-01-01T05:30:40+08:00"
     }
   ],
   "weather": {
     "city": "深圳",
     "condition": "阴",
     "temperature": 14,
-    "humidity": 59,
-    "wind": "东北风 20km/h"
+    "humidity": 58,
+    "wind": "东北风 19km/h"
   },
   "ui": {
     "eyebrow": "美股观察"
