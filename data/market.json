@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T18:30:38+08:00",
+  "updatedAt": "2027-01-02T19:00:49+08:00",
   "source": {
     "market": "Sina Finance hq.sinajs.cn",
     "weather": "Open-Meteo"
@@ -152,7 +152,7 @@
     "condition": "阴",
     "temperature": 15,
     "humidity": 56,
-    "wind": "北风 9km/h"
+    "wind": "北风 10km/h"
   },
   "ui": {
     "eyebrow": "A股观察"
